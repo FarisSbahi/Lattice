@@ -12,7 +12,7 @@ use clap::{Parser, Subcommand};
 #[command(name = "lattice-wallet", version, about = "Lattice Wallet")]
 struct Cli {
     /// Node RPC endpoint
-    #[arg(long, default_value = "http://127.0.0.1:9734")]
+    #[arg(long, default_value = "http://127.0.0.1:9732")]
     rpc: String,
     #[command(subcommand)]
     cmd: Cmd,

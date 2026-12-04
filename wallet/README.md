@@ -23,4 +23,4 @@ lattice-wallet send lat1... 2.5
 lattice-wallet redeem <solana-burn-signature>
 ```
 
-Talks to a local `latticed` on `127.0.0.1:9734`. Use `--rpc` to point it somewhere else.
+Talks to a local `latticed` on `127.0.0.1:9732`. Use `--rpc` to point it somewhere else.

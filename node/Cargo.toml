@@ -1,0 +1,32 @@
+[package]
+name = "latticed"
+version = "0.1.0"
+edition = "2021"
+description = "Lattice full node: SHA3-256 proof of work, ML-DSA-65 signatures, the $LATTICE redeem"
+license = "MIT"
+
+[[bin]]
+name = "latticed"
+path = "src/main.rs"
+
+[[bin]]
+name = "lattice-cli"
+path = "src/bin/lattice-cli.rs"
+
+[dependencies]
+anyhow = "1"
+bech32 = "0.11"
+clap = { version = "4", features = ["derive"] }
+hex = "0.4"
+ml-dsa = "0.0.4"
+num-bigint = "0.4"
+parking_lot = "0.12"
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha3 = "0.10"
+sled = "0.34"
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+axum = "0.7"
